@@ -1,0 +1,13 @@
+{
+  "format": "nelori-provenance/1",
+  "work": "3D7Z08SGQ9",
+  "asOf": "2026-12-06T18:11:38.693Z",
+  "versions": [
+    {
+      "version": 1,
+      "sha256": "3704f48e13e594989b4ce6471839e5ef71cb972c02c6dd19f6b96a17cceccf05",
+      "through": "2026-12-06T14:44:06.936Z"
+    }
+  ],
+  "signature": "77a9108bb4c72cee212b9c38931364887510a44e43fc54ff66718030dc858bb59ce87e3107b0fe7b4bab450c5031791e252e15bdcb1d1c2af7e1dc536b7de604"
+}
